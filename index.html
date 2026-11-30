@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="ca">
 <head>
@@ -89,7 +88,6 @@
 
         <ul class="navbar-nav me-auto mb-2 mb-lg-0">
 
-          <!-- PROJECTE 1 -->
           <li class="nav-item dropdown">
             <a class="nav-link dropdown-toggle" href="#"
               id="proj1Dropdown"
@@ -107,7 +105,6 @@
                   Comparem pera
                 </a>
               </li>
-
               <li>
                 <a class="dropdown-item" href="https://amalikr.github.io/contaminacio">
                   <i class="fa-solid fa-smog me-1"></i>
@@ -117,7 +114,6 @@
             </ul>
           </li>
 
-          <!-- PROJECTE 2 -->
           <li class="nav-item dropdown">
             <a class="nav-link dropdown-toggle" href="#"
               id="proj2Dropdown"
@@ -135,24 +131,21 @@
                   Tecnodouble
                 </a>
               </li>
-
               <li>
                 <a class="dropdown-item" href="https://amalikr.github.io/vectors">
                   <i class="fa-regular fa-compass me-1"></i>
-                  tecnoscnf
+                  Tecnoscanf
                 </a>
               </li>
-
               <li>
-                <a class="dropdown-item" href="https://amalikr.github.io/distancies">
+                <a class="dropdown-item" href="https://amalikr.github.io/Tecnowhile/">
                   <i class="fa-solid fa-arrows-left-right-to-line me-1"></i>
-                  tecno while
+                  Tecnowhile
                 </a>
               </li>
             </ul>
           </li>
 
-          <!-- PROJECTE 3 -->
           <li class="nav-item dropdown">
             <a class="nav-link dropdown-toggle" href="#"
               id="proj3Dropdown"
@@ -170,14 +163,12 @@
                   Environmental Epidemiological Analysis
                 </a>
               </li>
-
               <li>
                 <a class="dropdown-item" href="https://amalikr.github.io/dlnm">
                   <i class="fa-solid fa-smog me-1"></i>
                   Distributed Lag Non-linear Models
                 </a>
               </li>
-
               <li>
                 <a class="dropdown-item" href="https://amalikr.github.io/epidemiologia">
                   <i class="fa-solid fa-industry me-1"></i>
@@ -187,7 +178,7 @@
             </ul>
           </li>
 
-          <!-- PROJECTE 4: PROGRAMACIO C -->
+          <!-- PROGRAMACIO C -->
           <li class="nav-item dropdown">
             <a class="nav-link dropdown-toggle" href="#"
               id="programacioCDropdown"
@@ -195,7 +186,7 @@
               data-bs-toggle="dropdown"
               aria-expanded="false">
               <i class="fa-solid fa-laptop-code me-1"></i>
-              Programacio C
+              Programació C
             </a>
 
             <ul class="dropdown-menu" aria-labelledby="programacioCDropdown">
@@ -207,7 +198,13 @@
                 </a>
               </li>
 
-              <!-- TECNODOUBLE: ENLLAÇ CORREGIT -->
+              <li>
+                <a class="dropdown-item" href="https://amalikr.github.io/vectors">
+                  <i class="fa-solid fa-compass me-1"></i>
+                  Tecnoscanf
+                </a>
+              </li>
+
               <li>
                 <a class="dropdown-item" href="https://amalikr.github.io/Tecnodouble/">
                   <i class="fa-solid fa-calculator me-1"></i>
@@ -216,7 +213,7 @@
               </li>
 
               <li>
-                <a class="dropdown-item" href="https://amalikr.github.io/distancies">
+                <a class="dropdown-item" href="https://amalikr.github.io/Tecnowhile/">
                   <i class="fa-solid fa-arrows-left-right-to-line me-1"></i>
                   Tecnowhile
                 </a>
@@ -257,7 +254,7 @@
 
     <p class="lead">
       En aquesta web veurem projectes realitzats durant 1r de batxillerat
-      a la matèria de programacio:
+      a la matèria de programació:
     </p>
 
     <ul>
@@ -266,7 +263,6 @@
         nivell de nutrients: vitamines, minerals, polifenols i altres
         substàncies beneficioses.
       </li>
-
       <li>
         Projecte 2: 22 dies en 22 peus: és una cursa nàutica on aprenem
         a sumar vectors, calcular distàncies en GPS i altres activitats.
@@ -284,12 +280,10 @@
     themeToggle.addEventListener('click', () => {
       if (document.body.getAttribute('data-bs-theme') === 'dark') {
         document.body.setAttribute('data-bs-theme', 'light');
-        themeIcon.classList.remove('fa-sun');
-        themeIcon.classList.add('fa-moon');
+        themeIcon.classList.replace('fa-sun', 'fa-moon');
       } else {
         document.body.setAttribute('data-bs-theme', 'dark');
-        themeIcon.classList.remove('fa-moon');
-        themeIcon.classList.add('fa-sun');
+        themeIcon.classList.replace('fa-moon', 'fa-sun');
       }
     });
   </script>
