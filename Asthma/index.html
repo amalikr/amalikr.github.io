@@ -115,13 +115,29 @@ body[data-bs-theme=dark] .info-card {
     background: #383838;
 }
 
-.figure-placeholder {
-    border: 2px dashed #9aa2b1;
-    border-radius: 14px;
-    padding: 24px;
+.figure-box {
+    margin-top: 28px;
     text-align: center;
+}
+
+.figure-box img {
+    display: block;
+    width: 100%;
+    max-width: 850px;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 14px;
+    box-shadow: 0 5px 22px rgba(0,0,0,.12);
+}
+
+.figure-caption {
+    margin-top: 12px;
+    font-size: .95rem;
     color: #687386;
-    background: #8881;
+}
+
+body[data-bs-theme=dark] .figure-caption {
+    color: #c5d0dc;
 }
 
 .note {
@@ -276,13 +292,12 @@ La IL-5 pot ser produïda per diferents cèl·lules immunitàries, com els limf�
 
 </div>
 
-<div class="figure-placeholder mt-4">
-<i class="fa-solid fa-image d-block fs-2 mb-2"></i>
-<strong>Figura 1. IL-5 i eosinòfils</strong>
-<p class="mb-0">
-Desa la imatge com <code>il5-eosinofilos.png</code> dins la carpeta <code>images</code>.
+<!-- IMATGE 1: IL-5 I EOSINÒFILS -->
+<div class="figure-box">
+<img src="il5-eosinofilos.png.webp" alt="IL-5 i la seva acció sobre els eosinòfils">
+<p class="figure-caption">
+<strong>Figura 1.</strong> Acció de la interleucina-5 sobre els eosinòfils.
 </p>
-<!-- images/il5-eosinofilos.png -->
 </div>
 
 </section>
@@ -314,13 +329,9 @@ Consulta la fitxa oficial de 3VA2 al Protein Data Bank
 </a>
 </p>
 
-<div class="figure-placeholder mt-3">
-<i class="fa-solid fa-cubes-stacked d-block fs-2 mb-2"></i>
-<strong>Figura 2. Complex IL-5–IL-5Rα (PDB: 3VA2)</strong>
-<p class="mb-0">
-Insereix una captura de la visualització molecular com <code>estructura-3va2.png</code> dins <code>images</code>.
-</p>
-<!-- images/estructura-3va2.png -->
+<div class="note mt-3">
+<strong>Figura 2. Complex IL-5–IL-5Rα (PDB: 3VA2).</strong>
+Per visualitzar aquesta estructura molecular, pots consultar el model interactiu a la fitxa oficial del Protein Data Bank mitjançant l'enllaç anterior.
 </div>
 
 <div class="note mt-3">
@@ -331,13 +342,12 @@ Important: 3VA2 permet observar la interacció entre IL-5 i IL-5Rα. Aquesta est
 Quan la IL-5 s’uneix al receptor, s’activen vies de senyalització intracel·lular que inclouen JAK/STAT, MAPK i PI3K. Aquestes vies transmeten senyals que regulen les funcions dels eosinòfils.
 </p>
 
-<div class="figure-placeholder mt-3">
-<i class="fa-solid fa-diagram-project d-block fs-2 mb-2"></i>
-<strong>Figura 3. Receptor i vies de senyalització</strong>
-<p class="mb-0">
-Pots afegir-hi l’esquema corresponent de Pelaia et al. (2019), citant-ne la font.
+<!-- IMATGE 2: RECEPTOR IL-5 -->
+<div class="figure-box">
+<img src="il5-receptor.png.webp" alt="Receptor de la interleucina-5 i vies de senyalització">
+<p class="figure-caption">
+<strong>Figura 3.</strong> Receptor de la IL-5 i mecanisme de senyalització.
 </p>
-<!-- images/il5-receptor.png -->
 </div>
 
 </section>
@@ -376,13 +386,12 @@ La importància de la IL-5 en l’asma eosinofílica ha permès desenvolupar tra
 
 </div>
 
-<div class="figure-placeholder mt-4">
-<i class="fa-solid fa-pills d-block fs-2 mb-2"></i>
-<strong>Figura 4. Mecanisme d’acció dels tractaments anti-IL-5</strong>
-<p class="mb-0">
-Afegeix l’esquema dels mecanismes terapèutics i indica’n la font.
+<!-- IMATGE 3: MECANISME DELS FÀRMACS -->
+<div class="figure-box">
+<img src="mecanismo-farmacos.png.webp" alt="Mecanisme d'acció dels tractaments biològics dirigits contra IL-5 i el seu receptor">
+<p class="figure-caption">
+<strong>Figura 4.</strong> Mecanisme d’acció dels tractaments biològics anti-IL-5 i anti-IL-5Rα.
 </p>
-<!-- images/mecanismo-farmacos.png -->
 </div>
 
 <p class="mt-3">
